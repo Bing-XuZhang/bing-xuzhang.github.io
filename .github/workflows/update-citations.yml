@@ -7,7 +7,10 @@ name: Update citation count
 
 on:
   schedule:
-    - cron: "0 2 * * *" # daily 02:00 UTC (10:00 Beijing)
+    # two off-peak slots (GitHub cron drops round-hour jobs under load);
+    # 02:17 UTC = 10:17 Beijing, 14:23 UTC = 22:23 Beijing
+    - cron: "17 2 * * *"
+    - cron: "23 14 * * *"
   workflow_dispatch: # allow manual runs from the Actions tab
 
 permissions:

@@ -39,7 +39,7 @@ async function fetchWithRetry(url, attempts = 3) {
 
 async function citationsFromSerpApi(key) {
   const json = await fetchWithRetry(
-    `https://serpapi.com/search.json?engine=google_scholar_author&author_id=${SCHOLAR_USER}&hl=en&api_key=${key}`
+    `https://serpapi.com/search.json?engine=google_scholar_author&author_id=${SCHOLAR_USER}&hl=en&no_cache=true&api_key=${key}`
   );
   const data = JSON.parse(json);
   const table = data?.cited_by?.table;

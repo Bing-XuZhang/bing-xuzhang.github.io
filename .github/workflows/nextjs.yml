@@ -12,6 +12,13 @@ on:
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
 
+  # Rebuild after the citation-sync workflow completes: commits pushed by
+  # GITHUB_TOKEN do not fire the push event, so we listen for the sync
+  # workflow itself instead.
+  workflow_run:
+    workflows: ["Update citation count"]
+    types: [completed]
+
 # Sets permissions of the GITHUB_TOKEN to allow deployment to GitHub Pages
 permissions:
   contents: read
