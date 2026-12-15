@@ -7,3 +7,4 @@
 
 - *Applied Soft Computing* (ASOC), Elsevier
 - *IEEE Internet of Things Journal* (IoTJ), IEEE
+- *IEEE Transactions on Industrial Informatics* (TII), IEEE
