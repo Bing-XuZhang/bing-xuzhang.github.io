@@ -2,6 +2,10 @@ type = "list"
 title = "News"
 
 [[items]]
+date = "2026-12-22"
+content = "Our paper entitled *EATS-CMOEA: An external archive-based two-stage constrained multiobjective evolutionary algorithm* has been accepted by *Applied Soft Computing*!"
+
+[[items]]
 date = "2026-11-17"
 content = "I have been admitted to the **Doctor of Philosophy (PhD) in Electrical and Computer Engineering** programme at the [Faculty of Engineering, University of Macau](https://feg.um.edu.mo/ece/phd-programme)!"
 
