@@ -1,4 +1,4 @@
-A total of **3** papers have been published, among which **1** paper was published as the (co-)first author or (co-)corresponding author in SCI/EI journals. The work has been cited **41** times on Google Scholar, with an h-index of **1**.
+A total of **3** papers have been published, among which **1** paper was published as the (co-)first author or (co-)corresponding author in SCI/EI journals. The work has been cited **41** times on Google Scholar, with an h-index of **2**.
 
 ### Journal papers
 
